@@ -1,7 +1,7 @@
 {
-  "version": "2.0.10",
-  "url": "versions/2.0.10/hongguo-2.0.10.zip",
-  "sha256": "e981e2939adc6690beb3ff5db32a8962cc57eaab9057d6540b067a96cab87752",
+  "version": "2.0.11",
+  "url": "versions/2.0.11/hongguo-2.0.11.zip",
+  "sha256": "97a5e69a9851ded34c689653ef284114a3656c39c2ca52b74de4a4a54b38a837",
   "interfaceLevel": 3,
   "minimumContractRevision": 18
 }
