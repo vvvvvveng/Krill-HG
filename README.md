@@ -12,6 +12,7 @@ https://raw.githubusercontent.com/vvvvvveng/Krill-HG/main/update.json
 
 | 版本 | 清单 | zip |
 |---|---|---|
+| 2.0.4 | https://raw.githubusercontent.com/vvvvvveng/Krill-HG/main/versions/2.0.4/update.json | https://raw.githubusercontent.com/vvvvvveng/Krill-HG/main/versions/2.0.4/hongguo-2.0.4.zip |
 | 2.0.3 | https://raw.githubusercontent.com/vvvvvveng/Krill-HG/main/versions/2.0.3/update.json | https://raw.githubusercontent.com/vvvvvveng/Krill-HG/main/versions/2.0.3/hongguo-2.0.3.zip |
 | 2.0.2 | https://raw.githubusercontent.com/vvvvvveng/Krill-HG/main/versions/2.0.2/update.json | https://raw.githubusercontent.com/vvvvvveng/Krill-HG/main/versions/2.0.2/hongguo-2.0.2.zip |
 | 2.0.1 | https://raw.githubusercontent.com/vvvvvveng/Krill-HG/main/versions/2.0.1/update.json | https://raw.githubusercontent.com/vvvvvveng/Krill-HG/main/versions/2.0.1/hongguo-2.0.1.zip |
