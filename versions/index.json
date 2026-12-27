@@ -1,5 +1,5 @@
 {
-  "latest": "2.0.7",
+  "latest": "2.0.8",
   "versions": [
     {
       "version": "2.0.1",
@@ -42,6 +42,12 @@
       "update": "2.0.7/update.json",
       "zip": "2.0.7/hongguo-2.0.7.zip",
       "sha256": "26771a3f774f360b29f2819a11393e2bdd9dda11ed0e7c97c42ac40737713fb2"
+    },
+    {
+      "version": "2.0.8",
+      "update": "2.0.8/update.json",
+      "zip": "2.0.8/hongguo-2.0.8.zip",
+      "sha256": "12569b2c817c215f0d54e67a70664d5adfca5d3ea688bed4796437d936709bef"
     }
   ]
 }
