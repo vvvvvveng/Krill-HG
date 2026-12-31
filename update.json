@@ -1,9 +1,9 @@
 {
-  "version": "2.0.15",
-  "url": "versions/2.0.15/hongguo-2.0.15.zip",
-  "sha256": "6a5dd35dea1bb12d700f790eab657c12c761a700382b85230328efa2b1e447a7",
+  "version": "2.0.16",
+  "url": "versions/2.0.16/hongguo-2.0.16.zip",
+  "sha256": "8e5706b0c24edd61b3988a46faf5dc15e997faec850f85bf4e852237b00d6a64",
   "interfaceLevel": 3,
   "minimumContractRevision": 18,
   "publicKey": "VLir61+5JKOV8jV94wl/g1boAH2ki0FNuFwW5R7YrI8=",
-  "signature": "bvE6aoaMe3sode2nwx0HW//QmZFSnlUn5MFgrM2nyYjem7BFw39pqghol6VHtsVEAeerkt1A3+5TmFRLRPb1DA=="
+  "signature": "fGLPEi8omluAGdIpGU7FRPV4hegXemGiLVyHRa6oesCoMEASKH9BVIRXSplszhvrx4x4CUkEiiObKHT7jbW/DA=="
 }
