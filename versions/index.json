@@ -1,5 +1,5 @@
 {
-  "latest": "2.0.16",
+  "latest": "2.0.17",
   "versions": [
     {
       "version": "2.0.1",
@@ -96,6 +96,12 @@
       "update": "2.0.16/update.json",
       "zip": "2.0.16/hongguo-2.0.16.zip",
       "sha256": "8e5706b0c24edd61b3988a46faf5dc15e997faec850f85bf4e852237b00d6a64"
+    },
+    {
+      "version": "2.0.17",
+      "update": "2.0.17/update.json",
+      "zip": "2.0.17/hongguo-2.0.17.zip",
+      "sha256": "1f62af3cf438b92172812aa70c286630bbb84ef5490849b6a73cc3fecdac304a"
     }
   ]
 }
